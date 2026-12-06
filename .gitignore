@@ -48,3 +48,12 @@ app.*.map.json
 .widget_preview/
 
 build/
+**/google-services.json
+
+# Secrets & Keystore (Week 15)
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+build/symbols/
